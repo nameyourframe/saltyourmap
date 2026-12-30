@@ -1,0 +1,44 @@
+# SaltYourMap
+
+> Twelve countries, twelve dishes: cook for free with a servings calculator, with meat or vegetarian. Or design your own cookbook as a PDF with title, dedication and photo.
+
+- Pick a country: Every dish comes with meat and vegetarian. The amounts adjust to the number of people.
+- Cook it for free: Tick off ingredients and steps. If you like, the screen stays on while you cook.
+- Turn it into a book: You choose title, dedication and photo. The country is on the left, the dish on the right.
+
+## Prices
+- Cookbook: €9.90 (28 pages in A4 or US Letter as a PDF, with your title, your dedication and your photo)
+
+Orders are not open yet. Designing and the preview are free.
+
+## Questions
+
+### Does cooking here cost anything?
+No. All twelve recipes with the servings calculator are free and need no sign-up. Only the designed book as a PDF costs money.
+
+### Is every dish available as a vegetarian version?
+Yes. The vegetarian version is a complete recipe of its own. Sauerbraten, for example, is made with celeriac. For the book you choose: with meat, vegetarian or both on one page.
+
+### How many people do the amounts serve?
+The basic amounts serve four generously. On screen you can adjust them to 1 to 24 people, and for the book you set a fixed number.
+
+### What is on the pages of the book?
+On the left is the country with its flag, outline, a historical picture, a short story and the key figures. On the right is the dish with picture, origin, ingredients and method.
+
+### Where do the pictures come from?
+The historical pictures come from museums that release them for free use. The photos of the dishes were made with AI and are labelled as such. Where there is no photo yet, you see a drawing.
+
+### Can I leave out countries?
+Yes. You choose between one and twelve countries for your book. More countries are planned.
+
+### Can I cook without internet?
+Yes. After your first visit the page also opens offline. Add it to your home screen and it starts like an app.
+
+### How do I print the book?
+At home or at a copy shop, on both sides, so that country and dish lie side by side. With a spiral binding it stays open while you cook.
+
+## Languages
+- English: https://nameyourframe.github.io/saltyourmap/
+- Deutsch: https://nameyourframe.github.io/saltyourmap/de.html
+- Español: https://nameyourframe.github.io/saltyourmap/es.html
+- Français: https://nameyourframe.github.io/saltyourmap/fr.html
