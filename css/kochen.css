@@ -20,3 +20,10 @@
 @media(max-width:820px){.rkopf,.landinhalt{grid-template-columns:1fr}.rkopf figure{order:-1}}
 @media(max-width:699px){.kochen{padding-top:14px}.landwahl{display:flex;overflow-x:auto;margin:0 -16px;padding:4px 16px 10px;scrollbar-width:none}.landknopf{flex:none;width:92px;padding:8px 2px}.kochleiste{gap:10px 16px;padding:10px 0;position:static}.kochleiste .zaehler{flex:1}.kochleiste .zaehler output{flex:1;min-width:0}.umschalt{flex:1 1 100%}.umschalt button{flex:1;padding:8px 6px}.rteil{grid-template-columns:1fr;gap:26px}.landband{margin:0 -16px 18px}.landteil{margin-left:-16px;margin-right:-16px}.landinhalt dl{gap:14px}.buchruf .knopf{width:100%;text-align:center}}
 @media(prefers-reduced-motion:no-preference){.landknopf{transition:background .15s}}
+
+/* Buchwahl und Regionen */
+.buchzeile{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.buchzeile button{font:inherit;font-weight:700;font-size:1.05rem;min-height:48px;padding:8px 20px;border:2px solid var(--tinte);background:#fff;color:var(--tinte);cursor:pointer}.buchzeile button[aria-pressed=true]{background:var(--gelb)}.buchzeile button:focus-visible{outline:3px solid var(--tinte);outline-offset:3px}
+.landwahl.regionen{grid-template-columns:repeat(auto-fill,minmax(116px,1fr))}.landwahl.regionen .landknopf{padding:9px 6px 8px;line-height:1.2;hyphens:auto}.landwahl[hidden]{display:none}
+.rezept figure>svg{display:block;width:100%;height:auto}.regkarte{background:#fff;padding:12px}.regkarte svg{max-height:460px}
+.buchwahl .kachel b,.buchwahl .kachel small{display:block}.buchwahl .kachel small{font-weight:400;color:#5e5b57}
+@media(max-width:699px){.buchzeile{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}.buchzeile button{grid-column:span 2;padding:8px 4px;font-size:1rem;min-width:0}.buchzeile button:nth-child(n+4){grid-column:span 3}.landwahl.regionen .landknopf{width:112px}}

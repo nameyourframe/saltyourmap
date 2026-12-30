@@ -1,41 +1,47 @@
 # SaltYourMap
 
-> Twelve countries, twelve dishes: cook for free with a servings calculator, with meat or vegetarian. Or design your own cookbook as a PDF with title, dedication and photo.
+> Cook 67 dishes for free, with meat or vegetarian. Or design your own cookbook as a PDF: twelve countries of the world or every region of one country.
 
-- Pick a country: Every dish comes with meat and vegetarian. The amounts adjust to the number of people.
-- Cook it for free: Tick off ingredients and steps. If you like, the screen stays on while you cook.
-- Turn it into a book: You choose title, dedication and photo. The country is on the left, the dish on the right.
+- Pick a book: Twelve countries of the world or every region of Germany, Spain, France and England. Each region comes with a typical dish.
+- Cook for free: The amounts adjust to the number of people. If you like, the screen stays on while you cook.
+- Turn it into a book: You choose title, dedication, colours, font and cover picture. The region is on the left, the dish on the right.
 
 ## Prices
-- Cookbook: €9.90 (28 pages in A4 or US Letter as a PDF, with your title, your dedication and your photo)
+- Cookbook: €9.90 (One book of your choice, 22 to 38 pages in A4 or US Letter as a PDF, with your title, your colours and your picture)
 
 Orders are not open yet. Designing and the preview are free.
 
 ## Questions
 
 ### Does cooking here cost anything?
-No. All twelve recipes with the servings calculator are free and need no sign-up. Only the designed book as a PDF costs money.
+No. All 67 recipes with the servings calculator are free and need no sign-up. Only the designed book as a PDF costs money.
+
+### Which books are there?
+Five: twelve countries of the world, Germany with all 16 federal states, Spain with all 17 autonomous communities, France with its 13 regions in Europe and England with its nine regions.
 
 ### Is every dish available as a vegetarian version?
-Yes. The vegetarian version is a complete recipe of its own. Sauerbraten, for example, is made with celeriac. For the book you choose: with meat, vegetarian or both on one page.
+Yes. Either the dish is vegetarian to begin with or there is a second, complete version. For the book you choose: with meat, vegetarian or both on one page.
+
+### Where do the recipes come from?
+The texts are our own, written with the help of AI. For each dish, ingredients, amounts and cooking times were compared with published recipes, above all with the free cookbooks Koch-Wiki and Wikibooks. We have not cooked all of them ourselves yet. If something does not turn out as expected, please write to us.
+
+### Can I change colours, font and cover picture?
+Yes. There are 13 ready-made designs, your own colours and nine heading fonts. If you like, your own picture goes on the cover.
 
 ### How many people do the amounts serve?
 The basic amounts serve four generously. On screen you can adjust them to 1 to 24 people, and for the book you set a fixed number.
 
-### What is on the pages of the book?
-On the left is the country with its flag, outline, a historical picture, a short story and the key figures. On the right is the dish with picture, origin, ingredients and method.
-
 ### Where do the pictures come from?
-The historical pictures come from museums that release them for free use. The photos of the dishes were made with AI and are labelled as such. Where there is no photo yet, you see a drawing.
+The historical pictures in the world book come from museums that release them for free use. Photos of the dishes were made with AI and are labelled as such. Where there is no photo, you see a drawing.
 
-### Can I leave out countries?
-Yes. You choose between one and twelve countries for your book. More countries are planned.
+### Can I leave out countries or regions?
+Yes. You tick what goes into your book. A single region is enough.
 
 ### Can I cook without internet?
-Yes. After your first visit the page also opens offline. Add it to your home screen and it starts like an app.
+Yes. Whatever you have opened once also opens offline. Add the page to your home screen and it starts like an app.
 
 ### How do I print the book?
-At home or at a copy shop, on both sides, so that country and dish lie side by side. With a spiral binding it stays open while you cook.
+At home or at a copy shop, on both sides, so that region and dish lie side by side. With a spiral binding it stays open while you cook.
 
 ## Languages
 - English: https://nameyourframe.github.io/saltyourmap/
