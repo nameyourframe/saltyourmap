@@ -1,29 +1,32 @@
 # SaltYourMap
 
-> Cook 67 dishes for free, with meat or vegetarian. Or design your own cookbook as a PDF: twelve countries of the world or every region of one country.
+> Cook 302 dishes for free, with meat or vegetarian. Or design your own cookbook as a PDF: a whole continent, all 50 US states or your own region.
 
-- Pick a book: Twelve countries of the world or every region of Germany, Spain, France and England. Each region comes with a typical dish.
+- Pick a book: Every country of Europe, Africa, Asia, the Americas and Oceania, the 50 US states, or the regions of Germany, Spain, France and England. Each comes with a typical dish.
 - Cook for free: The amounts adjust to the number of people. If you like, the screen stays on while you cook.
 - Turn it into a book: You choose title, dedication, colours, font and cover picture. The region is on the left, the dish on the right.
 
 ## Prices
-- Cookbook: €9.90 (One book of your choice, 22 to 38 pages in A4 or US Letter as a PDF, with your title, your colours and your picture)
+- Cookbook: €9.90 (One book of your choice, 22 to 113 pages in A4 or US Letter as a PDF, with your title, your colours and your picture)
 
 Orders are not open yet. Designing and the preview are free.
 
 ## Questions
 
 ### Does cooking here cost anything?
-No. All 67 recipes with the servings calculator are free and need no sign-up. Only the designed book as a PDF costs money.
+No. All 302 recipes with the servings calculator are free and need no sign-up. Only the designed book as a PDF costs money.
 
 ### Which books are there?
-Five: twelve countries of the world, Germany with all 16 federal states, Spain with all 17 autonomous communities, France with its 13 regions in Europe and England with its nine regions.
+Twelve: Europe with 46 countries, Africa with 54, Asia with 48, North America with 23, South America with 12 and Oceania with 14, plus the USA with all 50 states. In addition, twelve countries of the world with detailed country pages, and Germany, Spain, France and England by region.
+
+### Which countries are included, and where?
+Included are the members of the United Nations plus Vatican City, Palestine, Kosovo and Taiwan. Russia is in the Europe book, while Turkey, Georgia, Armenia, Azerbaijan and Kazakhstan are in the Asia book and Cyprus is in the Europe book. This is a practical arrangement, not a political statement.
 
 ### Is every dish available as a vegetarian version?
 Yes. Either the dish is vegetarian to begin with or there is a second, complete version. For the book you choose: with meat, vegetarian or both on one page.
 
 ### Where do the recipes come from?
-The texts are our own, written with the help of AI. For each dish, ingredients, amounts and cooking times were compared with published recipes, above all with the free cookbooks Koch-Wiki and Wikibooks. We have not cooked all of them ourselves yet. If something does not turn out as expected, please write to us.
+The texts are our own, written with the help of AI. In the books World, Germany, Spain, France and England, ingredients, amounts and cooking times were compared with published recipes, above all with the free cookbooks Koch-Wiki and Wikibooks. The books of the continents and the USA follow the usual way of preparing the dish; we put together the amounts and steps ourselves. We have not cooked the recipes ourselves yet. If something does not turn out as expected, please write to us.
 
 ### Can I change colours, font and cover picture?
 Yes. There are 13 ready-made designs, your own colours and nine heading fonts. If you like, your own picture goes on the cover.
@@ -35,7 +38,7 @@ The basic amounts serve four generously. On screen you can adjust them to 1 to 2
 Every recipe states which of the 14 allergens that must be declared in the EU are in the ingredients. Ready-made products may contain more, so the packaging always counts.
 
 ### Where do the pictures come from?
-Maps, food symbols and patterns are original drawings. The historical pictures in the world book come from museums that release them for free use. Photos of the dishes were made with AI and are labelled as such. Where it says “Photo to follow”, the picture is still to come.
+Maps, food symbols and patterns are original drawings. The historical pictures in the world book come from museums that release them for free use. Photos of the dishes were made with AI and are labelled as such. Where it says “Photo to follow”, there is no photo yet. The book shows a drawing there too.
 
 ### Can I leave out countries or regions?
 Yes. You tick what goes into your book. A single region is enough.
