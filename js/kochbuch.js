@@ -19,7 +19,7 @@
     else if (e === 'ml') { if (us) { const c = rund(n / 240, .25); t = n >= 60 ? bruch(c) + ' ' + wort(K.tasse, c) : bruch(rund(n / 15, .5)) + ' ' + wort(K.einh.el, 2); } else { n = n >= 200 ? rund(n, 10) : rund(n, 5); t = n >= 1000 ? zahl(n / 1000, l, 2) + ' l' : n + ' ml'; } }
     else if (e === 'st') { n = GANZ.test(id) ? Math.max(1, Math.round(n)) : n < 5 ? rund(n, .5) : Math.round(n); return [bruch(n), wort(name, n)]; }
     else { n = e === 'zehe' || e === 'zweig' || e === 'prise' ? Math.max(1, Math.round(n)) : fein(n); t = bruch(n) + ' ' + wort(K.einh[e], n); }
-    const nm = wort(name, 2); return [t + (l === 'es' ? ' de' : l === 'fr' ? (/^([aeiouéèêâîœ]|huile|herbe)/i.test(nm) ? ' d’' : ' de') : ''), nm, l === 'fr' && /^([aeiouéèêâîœ]|huile|herbe)/i.test(nm)]; };
+    const nm = wort(name, 2); return [t + (l === 'es' || l === 'pt' ? ' de' : l === 'fr' ? (/^([aeiouéèêâîœ]|huile|herbe)/i.test(nm) ? ' d’' : ' de') : ''), nm, l === 'fr' && /^([aeiouéèêâîœ]|huile|herbe)/i.test(nm)]; };
   const zeile = (z, f, K, o) => { const [a, b, eng] = menge(z, f, K, o); return a ? a + (eng ? '' : ' ') + b : b; };
   const temp = (t, us, l) => t.replace(/\{(\d+)\}/g, (_, c) => us ? (+c === 74 ? 165 : Math.round((c * 1.8 + 32) / 25) * 25) + ' °F' : c + ' °C').replace(/\{t\}/g, l);
   const dauer = (m, K) => { const h = Math.floor(m / 60), r = m % 60; return (h ? h + ' ' + K.std : '') + (h && r ? ' ' : '') + (r ? r + ' ' + K.min : ''); };
@@ -70,7 +70,7 @@
     setze(o, K); const buch = o.buch || 'welt', reg = buch !== 'welt', KA = K.karten, DS = LOOK ? LOOK.f : 'Dela', GG = LOOK ? LOOK.a : '#ffcf1a', GT = LOOK ? LOOK.ad : '#1b1a1f';
     const [B, H] = o.papier === 'letter' ? [215.9, 279.4] : [210, 297], tinte = '#1b1a1f', grau = '#5e5b57', R = 14, sb = B - 2 * R, l = K.l, P = [], neu = (n, id, f, x = {}) => P.push({ name: n, id, get svg() { setze(o, K); return seite(f(), B, H, { schutz, ...x }); } }), wahl = (reg ? K.buecher[buch] : LAND).filter(q => o.laender.includes(q)); if (!wahl.length) return { seiten: [], n: 0 };
     const abs = (t, x, y, b, g, zh, x2 = {}) => { const Z = umbruch(t, b, g, 'Figtree', x2.fett); return [Z.map((q, i) => txt(x, y + g * .82 + i * zh, q, g, { a: 'start', ...x2 })).join(''), Z.length * zh]; };
-    const nf = n => n.toLocaleString({ en: 'en-US', de: 'de-DE', es: 'es-ES', fr: 'fr-FR' }[l]).replace(/\u202f/g, '\u00a0'), f = o.personen / 4, us = o.us;
+    const nf = n => n.toLocaleString({ en: 'en-US', de: 'de-DE', es: 'es-ES', fr: 'fr-FR', nl: 'nl-NL', pt: 'pt-PT' }[l]).replace(/\u202f/g, '\u00a0'), f = o.personen / 4, us = o.us;
     // Umschlag
     if (!o.bild) neu(K.w.deck, 'deck', () => { // Gemalte Landkarte über die ganze Seite, der Titel steht auf einem hellen Band
       const dk = EIG() ? LOOK.d : '#0f5560', me = EIG() ? AT.hell(LOOK.d, .22) : '#1f8a92', Z = o.titel ? umbruch(o.titel, sb - 10, 19, DS).slice(0, 3) : [], g = Math.min(19, ...Z.map(q => pass(q, sb - 10, 19, DS))), uh = o.unter ? 11 : 0, hh = Z.length * g * 1.12 + uh + 15; let s = AT.meer(0, 0, B, H, { a: dk, c: me, k: 17 });
