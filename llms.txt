@@ -31,8 +31,11 @@ Yes. There are 13 ready-made designs, your own colours and nine heading fonts. I
 ### How many people do the amounts serve?
 The basic amounts serve four generously. On screen you can adjust them to 1 to 24 people, and for the book you set a fixed number.
 
+### What do I need to know about allergies?
+Every recipe states which of the 14 allergens that must be declared in the EU are in the ingredients. Ready-made products may contain more, so the packaging always counts.
+
 ### Where do the pictures come from?
-The historical pictures in the world book come from museums that release them for free use. Photos of the dishes were made with AI and are labelled as such. Where there is no photo, you see a drawing.
+Maps, food symbols and patterns are original drawings. The historical pictures in the world book come from museums that release them for free use. Photos of the dishes were made with AI and are labelled as such. Where it says “Photo to follow”, the picture is still to come.
 
 ### Can I leave out countries or regions?
 Yes. You tick what goes into your book. A single region is enough.
