@@ -7,7 +7,10 @@
 - Turn it into a book: You choose title, dedication, colours, font and cover picture. The region is on the left, the dish on the right.
 
 ## Prices
-- Cookbook: €9.90 (One book of your choice, 22 to 113 pages in A4 or US Letter as a PDF, with your title, your colours and your picture)
+- 1 cookbook: €4.99 (One book of your choice, 22 to 113 pages in A4 or US Letter as a PDF, with your title, your colours and your picture)
+- 3 cookbooks: €9.99 (about €3.33 per book)
+- 6 cookbooks: €14.99 (about €2.50 per book)
+- All 12 cookbooks: €19.99 (about €1.67 per book)
 
 Orders are not open yet. Designing and the preview are free.
 
@@ -15,6 +18,9 @@ Orders are not open yet. Designing and the preview are free.
 
 ### Does cooking here cost anything?
 No. All 302 recipes with the servings calculator are free and need no sign-up. Only the designed book as a PDF costs money.
+
+### How do the packages work?
+You buy 1, 3, 6 or all 12 cookbooks. You only decide which books when you download. After the purchase the page shows how many you have left. The link in the e-mail opens your package on any device, and you may pass it on. A book only counts when you download it, and the same book counts only once. Packages are valid for three years.
 
 ### Which books are there?
 Twelve: Europe with 46 countries, Africa with 54, Asia with 48, North America with 23, South America with 12 and Oceania with 14, plus the USA with all 50 states. In addition, twelve countries of the world with detailed country pages, and Germany, Spain, France and England by region.
